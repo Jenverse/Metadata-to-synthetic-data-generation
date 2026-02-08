@@ -1,0 +1,8 @@
+Metric,Original,No Metadata,With Metadata
+Total Queries,500,500,500
+Avg. Query Length (chars),290.6,75.0,190.4
+Question Words (\%),43.4,100.0,39.6
+Code Terms (\%),76.6,96.6,84.6
+Unique Action Verbs,24,13,22
+Unique Question Words,10,6,10
+Unique Code Terms,18,9,15
